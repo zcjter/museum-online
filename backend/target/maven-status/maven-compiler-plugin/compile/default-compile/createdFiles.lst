@@ -1,0 +1,13 @@
+com\museum\repository\ActivityRepository.class
+com\museum\controller\ArtifactController.class
+com\museum\entity\Artifact.class
+com\museum\entity\Activity.class
+com\museum\MuseumApplication.class
+com\museum\entity\Museum.class
+com\museum\controller\ActivityController.class
+com\museum\controller\MuseumController.class
+com\museum\repository\MuseumRepository.class
+com\museum\service\ArtifactService.class
+com\museum\service\ActivityService.class
+com\museum\repository\ArtifactRepository.class
+com\museum\service\MuseumService.class
